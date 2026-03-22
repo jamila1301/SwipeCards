@@ -11,7 +11,7 @@ import SwiftUI
 struct SwipeCardsApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CardStackView()
         }
     }
 }
